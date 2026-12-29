@@ -1,0 +1,265 @@
+AIML PRACTICALS    /    Aditi Kumari
+
+01   Student-course knowledge base
+SWI-Prolog equivalent
+
+Aditi and Riya share aiml
+
+
+02   Arithmetic, factorial and Fibonacci
+SWI-Prolog
+
+Sum = 15, difference = 9, product = 36
+Quotient = 4.00
+5! = 120
+First 8 terms = [0,1,1,2,3,5,8,13]
+
+
+03   Recursive list operations
+SWI-Prolog
+
+Joined = [1,2,3,4,5]
+Reversed = [5,4,3,2,1]
+Contains 3? yes
+Length = 5
+
+
+04   College timetable queries
+SWI-Prolog equivalent
+
+AI/ML teacher on Monday at 9 = meera
+Subject in lab2 on Monday at 11 = python
+Kabir's room on Tuesday at 10 = r203
+
+
+05   Student performance rules
+SWI-Prolog
+
+aditi (91) = topper
+aman (64) = average
+riya (35) = fail
+sana (85) = topper
+dev (40) = average
+
+
+06   Breadth-first search
+SWI-Prolog
+
+Shortest path = [a,c,e,f]
+Edges = 3
+
+
+07   Greedy best-first search
+SWI-Prolog
+
+Greedy path = [s,a,g]
+Cost = 9
+
+
+08   A* search
+SWI-Prolog
+
+Optimal path = [s,b,c,g]
+Cost = 5
+
+
+09   Hill climbing
+SWI-Prolog
+
+Visited = [1,2,3,4,5]
+Maximum at x = 5, f(x) = 25
+
+
+10   Simulated annealing
+SWI-Prolog
+
+Hill climbing     x = 2, score = 6
+Annealing best    x = 7, score = 10
+
+
+11   Map colouring as a constraint problem
+SWI-Prolog
+
+wa = red
+nt = green
+sa = blue
+q = red
+nsw = green
+v = red
+t = red
+
+
+12   N-Queens with backtracking
+SWI-Prolog
+
+N = 4, solutions = 2
+[2,4,1,3]
+[3,1,4,2]
+
+
+13   Blocks World state validation
+Python 3
+
+A on B on C = True
+Wrong clear set = False
+Cycle = False
+
+
+14   Elective course adviser
+Python 3
+
+Recommended electives
+- Machine Learning
+- Data Analytics
+
+
+15   First-order resolution and unification
+Python 3
+
+Substitution = {'?x': 'Socrates'}
+Resolvent = [(True, 'Mortal', 'Socrates')]
+Final clause = []
+Mortal(Socrates) proved = True
+
+
+16   Semantic networks and forward chaining
+Python 3
+
+Mithu has feathers
+Mithu is_a Animal
+Mithu is_a Bird
+Mithu needs food
+
+
+17   Rule-based eligibility checks
+Python 3
+
+Asha ['work']
+Ravi ['vote', 'work']
+Neha ['drive', 'work']
+
+
+18   Printer fault diagnosis
+Python 3
+
+Case 1 = Paper jam
+Case 2 = Ink cartridge nearly empty, Print queue stalled
+Case 3 = Insufficient evidence
+
+
+19   Bayes’ theorem for fault detection
+Python 3
+
+P(defect) = 2.00%
+P(+ | defect) = 95.00%
+P(+ | good) = 5.00%
+P(+) = 6.80%
+P(defect | +) = 27.94%
+
+
+20   The burglary-alarm Bayesian network
+Python 3
+
+P(B=1,E=0,A=1,J=1,M=1) = 0.0005910156
+Sum of all joint probabilities = 1.000000
+P(J=1,M=1) = 0.00208410
+P(B=1 | J=1,M=1) = 28.4172%
+
+
+21   Weighted confidence rules
+Python 3
+
+High temperature contributes 0.45
+Loud fan contributes 0.24
+Slow response contributes 0.08
+Overheating confidence = 77%
+Flag overheating
+
+
+22   Weather prediction with Bayes’ rule
+Python 3
+
+85% RH, 22 C -> Rain
+Rain = 75.68%, Dry = 24.32%
+45% RH, 31 C -> Dry
+Rain = 8.70%, Dry = 91.30%
+
+
+23   Tic-Tac-Toe with minimax
+Python 3
+
+Start = XX..O.... (dots are empty)
+O plays 3 -> XXO .O. ...
+X plays 7 -> XXO .O. X..
+O plays 4 -> XXO OO. X..
+X plays 6 -> XXO OOX X..
+O plays 8 -> XXO OOX XO.
+X plays 9 -> XXO OOX XOX
+Draw
+
+
+24   Alpha-beta pruning
+Python 3
+
+Minimax      value = 5, leaves = 9
+Alpha-beta   value = 5, leaves = 5
+Leaves skipped = 4 of 9 (44.4%)
+
+
+25   Naive Bayes message classification
+Python 3
+
+P(normal | free, win) = 20.00%
+P(spam | free, win) = 80.00%
+Prediction = spam
+
+
+26   Min-max scaling and standardization
+Python 3
+
+Marks   Min-max    Z-score
+   40      0.00     -1.414
+   50      0.25     -0.707
+   60      0.50      0.000
+   70      0.75      0.707
+   80      1.00      1.414
+Z-score mean = 0.00
+Z-score standard deviation = 1.00
+
+
+27   Exam outcome prediction
+Python 3
+
+Asha  88%  24/30  Likely pass
+Aman  70%  26/30  At risk
+Sara  90%  10/30  At risk
+Dev   75%  12/30  Likely pass
+
+
+28   Bias and variance in decision trees
+Python 3
+
+Depth    Bias^2   Variance   Expected Brier loss
+1        0.0532   0.0367     0.2174
+2        0.0023   0.0155     0.1453
+4        0.0022   0.0517     0.1815
+Full     0.0021   0.1299     0.2595
+
+
+29   Accuracy from a confusion matrix
+Python 3
+
+Predicted +    Predicted -
+Actual +             42             12
+Actual -              8             38
+Accuracy = 80.00%
+
+
+30   Loan classification and evaluation
+Python 3
+
+Predictions = [1, 1, 1, 1, 0, 0, 0, 0]
+TP = 3, TN = 2, FP = 1, FN = 2
+Precision = 75.00%
+Recall = 60.00%
+F1-score = 66.67%
